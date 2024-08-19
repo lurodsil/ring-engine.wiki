@@ -99,6 +99,18 @@ A deceptive spring that might not work as expected, possibly used as a trap or c
 
 ![image](https://github.com/user-attachments/assets/8b94713d-57a9-48eb-b77e-b687d224b5f6)
 
+## Switch
+
+A mechanism that the character can activate to open doors, move platforms, or trigger events within the level.
+
+![image](https://github.com/user-attachments/assets/babc0b51-0010-4b97-adac-0ba0a66a1b8f)
+
+## Cannon
+
+A device that shoots the character out, allowing them to reach distant parts of the level quickly.
+
+![image](https://github.com/user-attachments/assets/62f690b2-51c7-4c3a-9194-7253e5a97f57)
+
 
 
 
