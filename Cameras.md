@@ -16,7 +16,7 @@ Follows the player looking to one direction only, used in 2D sections or even 3D
 ![image](https://github.com/user-attachments/assets/a039c8c3-bc16-4b0a-ab0a-89be51955d02)
 
 # Obj Camera Pan
-The camera will be fixed at a point and will focus on the player. Leave "Move to Position" unchecked if you want to cut directly to this camera instead of interpolating to its position.
+The camera will be fixed at a point and will focus on the player. Leave "Move to Position" unchecked if you want to stop the camera movement instead of interpolating to its position.
 
 ![image](https://github.com/user-attachments/assets/cbbaa313-a011-4a70-b4c2-0a94ab67be1f)
 
