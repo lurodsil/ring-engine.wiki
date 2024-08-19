@@ -21,6 +21,25 @@ Devices that launch the character into the air when they step on them, often use
 
 ![image](https://github.com/user-attachments/assets/8737358f-c4bc-4aca-8f22-b02cb50fc8bd)
 
+## Select Cannon
+
+A cannon that the player can use to launch the character in a specific direction, often to reach distant platforms or areas.
+
+![image](https://github.com/user-attachments/assets/ee5d2630-1be7-4394-9422-3c04d09a9c12)
+
+## Trick Jump Panel
+
+A jump that allows the player to perform tricks or stunts in the air.
+
+![image](https://github.com/user-attachments/assets/1d699e2c-575d-4399-83c9-ce831b34747d)
+
+## Up Reel
+
+A device that pulls the character upward, usually to reach higher platforms or areas.
+
+![image](https://github.com/user-attachments/assets/7b44579e-46d1-4d44-8946-df104876b73b)
+
+
 
 
 
