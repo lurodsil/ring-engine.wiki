@@ -11,4 +11,10 @@ Activate a different type of camera when the player is inside the trigger. The c
 
 ![image](https://github.com/user-attachments/assets/c59ed49e-654b-4c13-b369-0547aba19ab5)
 
+# Change Volume Camera
+Follows the player looking to one direction only, used in 2D sections or even 3D, the most common camera. (boost distances are not working yet).
+
+![image](https://github.com/user-attachments/assets/a039c8c3-bc16-4b0a-ab0a-89be51955d02)
+
+
 
